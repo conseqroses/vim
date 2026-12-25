@@ -22,4 +22,4 @@ minimal vim configuration using `vim-plug`.
 ```sh
 cp .vimrc ~/
 ```
-Inside Vim, run `:PlugInstall` to install the plugins.
+inside vim, run `:PlugInstall` to install the plugins.
