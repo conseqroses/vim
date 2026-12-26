@@ -1,6 +1,6 @@
 # vim
 
-minimal vim configuration using `vim-plug`.
+simple vim configuration using `vim-plug`.
 
 ## plugins
 - `preservim/nerdtree`
